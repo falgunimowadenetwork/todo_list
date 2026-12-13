@@ -25,4 +25,4 @@ A simple and responsive To-Do List application built using HTML, CSS, and JavaSc
 
 ## Author
 
-Chetan Rakhade
+Falguni Mowade
